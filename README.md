@@ -1,16 +1,96 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Spendora 💚
+### Smart Personal Finance & Expense Tracker
 
-Currently, two official plugins are available:
+Spendora is a personal finance management application that helps users track income, manage expenses, set monthly budgets, and understand their spending habits through interactive analytics.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **User Authentication** – Secure signup and login using Supabase.
+- **Dashboard** – Track total balance, monthly income, and expenses.
+- **Transaction Management** – Add, edit, delete, and view transactions.
+- **Budget Management** – Set overall monthly and category-wise budgets.
+- **Financial Analytics** – Visualize income, expenses, and spending patterns.
+- **Category Insights** – Understand category-wise spending.
+- **Profile Settings** – Update profile information and password.
+- **Recent Transactions** – Quickly view your latest financial activities.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| CSS | Styling and responsive UI |
+| Supabase | Authentication and database |
+| PostgreSQL | Data storage |
+| Chart.js | Financial charts |
+| React Router | Navigation |
+| Vite | Development and build tool |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎨 Design
+
+- Forest green and ivory color palette.
+- Clean and modern dashboard.
+- Responsive layouts.
+- Interactive financial visualizations.
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Sahil-Parate03/Spendora.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd Spendora
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file in the root directory:
+
+```env
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+```
+
+Use your own Supabase project credentials.
+
+### 5. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 🔐 Security
+
+- Supabase authentication.
+- Row Level Security (RLS) for user data isolation.
+- Environment variables for project configuration.
+- Sensitive credentials are excluded from Git.
+
+## 📌 Project Status
+
+Core application features implemented. Deployment and further improvements are planned.
+
+## 👨‍💻 Author
+
+**Sahil Parate**
+
+- GitHub: [Sahil-Parate03](https://github.com/Sahil-Parate03)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
